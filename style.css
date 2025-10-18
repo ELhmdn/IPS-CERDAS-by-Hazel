@@ -1,0 +1,420 @@
+/* ======================================================= */
+/* START: GLOBAL RESET & FONT */
+/* ======================================================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* Warna latar belakang lembut */
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth; /* Scroll halus antar section */
+}
+
+h1, h2, h3 {
+    color: #1a4a75; /* Biru tua untuk judul */
+}
+
+.cta-button {
+    background-color: #ff6f61; /* Warna oranye cerah */
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+.cta-button:hover {
+    background-color: #e65a50;
+    transform: translateY(-2px);
+}
+/* ======================================================= */
+/* END: GLOBAL RESET & FONT */
+/* ======================================================= */
+
+
+/* ======================================================= */
+/* START: 1. NAVBAR & HEADER */
+/* ======================================================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #00bcd4; /* Teal cerah */
+}
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #00bcd4;
+}
+.menu-toggle {
+    display: none; /* Default sembunyikan di desktop */
+}
+/* ======================================================= */
+/* END: 1. NAVBAR & HEADER */
+/* ======================================================= */
+
+
+/* ======================================================= */
+/* START: 1. HERO SECTION (BERANDA) */
+/* ======================================================= */
+.hero {
+    background: #1a4a75; /* Latar belakang placeholder */
+    color: white;
+    text-align: center;
+    padding: 150px 20px;
+}
+.hero-content h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: white;
+}
+/* ======================================================= */
+/* END: 1. HERO SECTION (BERANDA) */
+/* ======================================================= */
+
+
+/* ======================================================= */
+/* START: 1. MATERI SECTION (4 PILAR) */
+/* ======================================================= */
+.materi-section {
+    padding: 80px 5%;
+    text-align: center;
+}
+.materi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+.materi-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer; /* Cursor pointer untuk memicu Modal */
+    position: relative;
+    padding-bottom: 60px; /* Tambah ruang di bawah untuk link */
+}
+.materi-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+.materi-card i {
+    font-size: 3em;
+    color: #00bcd4;
+    margin-bottom: 15px;
+}
+.external-link {
+    display: block;
+    position: absolute; /* Posisikan relatif terhadap card */
+    bottom: 15px;
+    left: 30px;
+    right: 30px;
+    text-align: right;
+    text-decoration: none;
+    color: #ff6f61; /* Warna cerah */
+    font-weight: 600;
+    font-size: 0.9em;
+    padding-top: 10px;
+    border-top: 1px solid #eee; /* Garis pemisah */
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.external-link:hover {
+    color: #1a4a75; /* Biru tua saat di hover */
+}
+
+/* ======================================================= */
+/* END: 1. MATERI SECTION (4 PILAR) */
+/* ======================================================= */
+
+
+/* ======================================================= */
+/* START: MODAL STYLES */
+/* ======================================================= */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 2000; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto; 
+    background-color: rgba(0,0,0,0.5); 
+    padding-top: 60px;
+}
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto; 
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #888;
+    width: 80%; 
+    max-width: 600px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+.close-button {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.close-button:hover,
+.close-button:focus {
+    color: #333;
+    text-decoration: none;
+}
+#quiz-input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+/* ======================================================= */
+/* END: MODAL STYLES */
+/* ======================================================= */
+
+
+/* ======================================================= */
+/* START: 2. ARENA GAME SECTION */
+/* ======================================================= */
+.game-section {
+    padding: 60px 5%;
+    background-color: #e8f5e9; /* Warna latar belakang ringan untuk game */
+    text-align: center;
+}
+.game-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+}
+#game-input {
+    padding: 10px;
+    width: calc(100% - 100px); /* Sesuaikan dengan tombol Jawab */
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: inline-block;
+}
+#game-submit {
+    padding: 10px 15px;
+    font-size: 1em;
+    vertical-align: top;
+}
+/* ======================================================= */
+/* END: 2. ARENA GAME SECTION */
+/* ======================================================= */
+
+
+/* ======================================================= */
+/* START: 4. LITERASI SECTION (ARTIKEL & MEDIA) */
+/* ======================================================= */
+.literasi-section {
+    padding: 60px 5%;
+    background-color: #ffffff;
+}
+.article-tips, .media-kreatif {
+    margin-bottom: 40px;
+}
+.article-card {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-left: 5px solid #00bcd4;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+.media-grid {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+.media-item {
+    flex: 1;
+    background-color: #f0f8ff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+.media-item i {
+    font-size: 2em;
+    color: #ff6f61;
+    margin-bottom: 10px;
+}
+.media-item:hover {
+    background-color: #e0f2ff;
+}
+/* ======================================================= */
+/* END: 4. LITERASI SECTION (ARTIKEL & MEDIA) */
+/* ======================================================= */
+
+
+/* ======================================================= */
+/* START: 5. TANYA JAWAB SECTION (ACCORDION) */
+/* ======================================================= */
+.faq-section {
+    padding: 60px 5%;
+    background-color: #f4f7f6;
+}
+.accordion {
+    max-width: 700px;
+    margin: 20px auto;
+}
+.accordion-header {
+    background-color: #ffffff;
+    color: #1a4a75;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 1.1em;
+    transition: 0.4s;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    border-left: 4px solid transparent;
+}
+.accordion-header:hover {
+    background-color: #eaf0f4;
+}
+.accordion-header.active {
+    border-left-color: #00bcd4;
+}
+.accordion-content {
+    padding: 0 18px;
+    background-color: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    margin-bottom: 10px;
+    border-radius: 0 0 8px 8px;
+}
+/* ======================================================= */
+/* END: 5. TANYA JAWAB SECTION (ACCORDION) */
+/* ======================================================= */
+
+
+/* ======================================================= */
+/* START: 6. KONTAK KAMI SECTION */
+/* ======================================================= */
+.kontak-section {
+    padding: 60px 5%;
+    text-align: center;
+    background-color: #ffffff;
+}
+.contact-form {
+    max-width: 500px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact-form input[type="text"], 
+.contact-form input[type="email"], 
+.contact-form textarea {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1em;
+}
+.contact-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+/* ======================================================= */
+/* END: 6. KONTAK KAMI SECTION */
+/* ======================================================= */
+
+
+/* ======================================================= */
+/* START: FOOTER */
+/* ======================================================= */
+footer {
+    background-color: #808080;
+    color: white;
+    text-align: center;
+    padding: 10px 5%;
+    font-size: 0.9em;
+}
+/* ======================================================= */
+/* END: FOOTER */
+/* ======================================================= */
+
+
+/* ======================================================= */
+/* START: MEDIA QUERIES (RESPONSIVE) */
+/* ======================================================= */
+@media (max-width: 992px) {
+    .materi-grid {
+        grid-template-columns: 1fr 1fr; /* 2 kolom di tablet */
+    }
+    .media-grid {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar nav {
+        display: none; /* Sembunyikan nav menu */
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 65px; 
+        left: 0;
+        background-color: #fff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 10px 0;
+    }
+    .navbar nav a {
+        margin: 10px 20px;
+        text-align: center;
+        width: auto;
+    }
+    .navbar nav.active { /* Class ini ditambahkan oleh JS */
+        display: flex;
+    }
+    .menu-toggle {
+        display: block;
+        cursor: pointer;
+        font-size: 1.5em;
+        color: #1a4a75;
+    }
+    .materi-grid {
+        grid-template-columns: 1fr; /* 1 kolom di mobile */
+    }
+    .hero-content h1 {
+        font-size: 2em;
+    }
+}
+/* ======================================================= */
+/* END: MEDIA QUERIES (RESPONSIVE) */
+/* ======================================================= */

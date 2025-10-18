@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPS Cerdas - Jelajahi Ilmu Sosial dengan Seru!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">IPS Cerdas</div>
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#materi">Materi IPS</a>
+            <a href="#game">Arena Game</a>
+            <a href="#literasi">Literasi</a>
+            <a href="#tanya-jawab">Tanya Jawab</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+        <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i></div>
+    </header>
+    <section id="beranda" class="hero">
+        <div class="hero-content">
+            <h1>Jelajahi Dunia, Pahami Masyarakat!</h1>
+            <p>IPS adalah kunci untuk mengerti dunia di sekitarmu. Yuk, mulai petualanganmu!</p>
+            <button class="cta-button" onclick="scrollToSection('materi')">Mulai Eksplorasi</button>
+        </div>
+    </section>
+   <section id="materi" class="materi-section">
+    <h2>Pilar Ilmu Pengetahuan Sosial</h2>
+    <div class="materi-grid">
+        
+        <div class="materi-card" data-materi="geografi">
+            <i class="fas fa-globe-asia"></i>
+            <h3>Geografi</h3>
+            <p>Mempelajari lokasi, ruang, dan interaksi manusia dengan lingkungannya.</p>
+            <a href="https://id.wikipedia.org/wiki/Geografi" target="_blank" class="external-link">
+                Eksplorasi Lebih Lanjut <i class="fas fa-external-link-alt"></i>
+            </a>
+        </div>
+        
+        <div class="materi-card" data-materi="ekonomi">
+            <i class="fas fa-chart-line"></i>
+            <h3>Ekonomi</h3>
+            <p>Memahami produksi, distribusi, dan konsumsi sumber daya.</p>
+            <a href="https://id.wikipedia.org/wiki/Ekonomi" target="_blank" class="external-link">
+                Eksplorasi Lebih Lanjut <i class="fas fa-external-link-alt"></i>
+            </a>
+        </div>
+        
+        <div class="materi-card" data-materi="sejarah">
+            <i class="fas fa-book-open"></i>
+            <h3>Sejarah</h3>
+            <p>Mengungkap masa lalu untuk merencanakan masa depan yang lebih baik.</p>
+            <a href="https://id.wikipedia.org/wiki/Sejarah" target="_blank" class="external-link">
+                Eksplorasi Lebih Lanjut <i class="fas fa-external-link-alt"></i>
+            </a>
+        </div>
+        
+        <div class="materi-card" data-materi="sosiologi">
+            <i class="fas fa-users"></i>
+            <h3>Sosiologi</h3>
+            <p>Mengamati perilaku sosial, masyarakat, dan interaksi kelompok.</p>
+            <a href="https://id.wikipedia.org/wiki/Sosiologi" target="_blank" class="external-link">
+                Eksplorasi Lebih Lanjut <i class="fas fa-external-link-alt"></i>
+            </a>
+        </div>
+    </div>
+</section>
+    <div id="materi-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3 id="modal-title"></h3>
+            <div id="modal-explanation"></div>
+            <h4>Uji Pemahaman!</h4>
+            <div id="modal-quiz"></div>
+            <button id="check-answer" class="cta-button">Cek Jawaban</button>
+            <p id="quiz-result"></p>
+        </div>
+    </div>
+    <section id="game" class="game-section">
+        <h2>🧠 Arena Game Kecerdasan IPS!</h2>
+        <p>Belajar sambil bermain! Coba mini-game untuk mengasah ingatan dan logika IPS mu.</p>
+        
+        <div class="game-box">
+            <h3>Game Cepat: Tebak Kata Kunci</h3>
+            <p>Tebak istilah IPS dari deskripsi singkat yang diberikan.</p>
+            <div id="game-area">
+                <p id="game-question">Loading...</p>
+                <input type="text" id="game-input" placeholder="Tulis jawabanmu...">
+                <button id="game-submit" class="cta-button">Jawab</button>
+                <p id="game-feedback"></p>
+                <p id="game-score">Skor: 0</p>
+            </div>
+        </div>
+    </section>
+   <section id="literasi" class="literasi-section">
+    <h2>📚 Literasi IPS</h2>
+    <div class="article-tips">
+        <h3>Artikel Terbaru & Tips Belajar</h3>
+        
+        <div class="article-card">
+            <h4>Sejarah di Era Digital</h4>
+            <p>Mengaitkan peristiwa masa lalu dengan tren teknologi saat ini.</p>
+            <a href="https://kumparan.com/milahardiani06/sejarah-di-era-digital-bagaimana-teknologi-bisa-menghidupkan-masa-lalu-23wpVSQDv2P" target="_blank">Baca Selengkapnya →</a>
+        </div>
+        
+        <div class="article-card">
+            <h4>Tips Belajar IPS</h4>
+            <p>Cara belajar IPS dengan menyenangkan.</p>
+            <a href="https://www.kompasiana.com/hotmaidaberutu2941/67b84c49c925c4284e1e2fd2/tips-dan-trik-untuk-menjadikan-pembelajaran-ips-lebih-menyenangkan" target="_blank">Baca Selengkapnya →</a>
+        </div>
+    </div>
+
+    <div class="media-kreatif">
+        <h3>Media & Konten Kreatif</h3>
+        <div class="media-grid">
+        
+            <a href="https://youtu.be/K8tzoQsHXhQ?si=xvQIVlckBveDoLhc" target="_blank" class="media-item">
+                <i class="fas fa-video"></i>
+                <h4>Video: "Peran Gen Z dalam Ekonomi Kreatif"</h4>
+                <p>Tonton video tentang tren ekonomi anak muda.</p>
+            </a>
+            
+            <a href="https://youtu.be/IX70LRChaOU?si=ozGJ3FV_CxPvXfYk" target="_blank" class="media-item">
+                <i class="fas fa-image"></i>
+                <h4>Apa itu ilmu geografi?</h4>
+                <p>Video tentang ilmu Geografi yang mudah dipahami.</p>
+            </a>
+        </div>
+    </div>
+</section>
+    <section id="tanya-jawab" class="faq-section">
+        <h2>❓ Tanya Jawab Populer</h2>
+        <div class="accordion">
+            <div class="accordion-item">
+                <button class="accordion-header">Apa bedanya Sosiologi dengan Antropologi?</button>
+                <div class="accordion-content">
+                    <p>Sosiologi fokus pada masyarakat modern dan strukturnya. Antropologi fokus pada budaya dan peradaban manusia secara luas, seringkali termasuk masyarakat tradisional.</p>
+                </div>
+            </div>
+        <div class="accordion">
+            <div class="accordion-item">
+                <button class="accordion-header">Apa yang dimaksud dengan interaksi sosial?</button>
+                <div class="accordion-content">
+                    <p>Interaksi sosial adalah hubungan timbal balik antara dua orang atau lebih yang saling memengaruhi, baik melalui tindakan, komunikasi, maupun sikap. Contoh: kerja sama dalam gotong royong atau saling menyapa di lingkungan sekolah.</p>
+                </div>
+            </div>
+        <div class="accordion">
+            <div class="accordion-item">
+                <button class="accordion-header">Apa dampak positif dan negatif globalisasi bagi masyarakat Indonesia?</button>
+                <div class="accordion-content">
+                    <p>Dampak positif: kemajuan teknologi, kemudahan komunikasi, akses pendidikan dan informasi lebih luas. Dampak negatif: masuknya budaya asing, gaya hidup konsumtif, dan menurunnya rasa cinta produk lokal.</p>
+                </div>
+            </div>
+             <div class="accordion-item">
+                <button class="accordion-header">Bagaimana cara paling seru belajar Sejarah?</button>
+                <div class="accordion-content">
+                    <p>Coba kunjungi museum virtual, tonton film dokumenter, atau ikuti simulasi peran tokoh sejarah!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+   <section id="kontak" class="kontak-section">
+    <h2>📧 Hubungi Kami</h2>
+    <p>Melalui email : <strong> ajamjr69@gmail.com </strong> atau DM instagram : <strong> @zzelhmdn_ </strong></p>
+
+
+
+        <p>&copy; 2025 IPS Cerdas | Belajar IPS dengan keren😎</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
